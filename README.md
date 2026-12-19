@@ -9,6 +9,12 @@ aynı kurallar geçerlidir.
 - **Canlı uygulama:** https://web203-ders-yonetimi.vercel.app
 - **Kaynak kod:** https://github.com/berkayock2222-afk/web203-ders-yonetimi
 
+Canlı uygulamada her rol için hazır demo hesaplar ve örnek dersler vardır:
+`demo.yonetici@example.com`, `demo.ogretmen1@example.com`, `demo.ogretmen2@example.com`,
+`demo.ogrenci1@example.com`, `demo.ogrenci2@example.com`. Şifre depoda yer almaz, teslimle
+birlikte ayrıca iletilir. **Kayıt ol** sayfasından yeni hesap da açılabilir; yeni hesaplar öğrenci
+olarak başlar ve rolü yönetici hesabından **Kullanıcılar** sayfasında değiştirilir.
+
 ## Kullanılan araçlar
 
 | Araç | Kullanım |
@@ -150,6 +156,10 @@ Storage yükleme/görme izinleri ve kayıt silindikten sonraki davranış.
 # test.yonetici@example.com hesapları (yönetici rolüyle) ve .env.test.local içinde TEST_SIFRESI
 node --env-file=.env.local --env-file=.env.test.local scripts/erisim-testi.mjs
 ```
+
+Test kendi T1/T2/T3 derslerini, kayıtlarını, ödevlerini ve teslimlerini oluşturur; bu yüzden canlı
+veritabanında değil, ayrı bir test projesinde çalıştırılması önerilir. (Teslim öncesinde canlı
+projede çalıştırılmış ve 91/91 kontrol geçmiştir; test verileri ardından temizlenmiştir.)
 
 ## Proje yapısı
 
