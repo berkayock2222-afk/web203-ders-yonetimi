@@ -48,7 +48,7 @@ olarak başlar ve rolü yönetici hesabından **Kullanıcılar** sayfasında de�
 
 ## Veri modeli
 
-`supabase/migrations/` klasöründeki iki göç dosyası veritabanının tamamını kurar.
+`supabase/migrations/` klasöründeki üç göç dosyası (sırayla) veritabanının tamamını kurar.
 
 ```
 auth.users 1──1 kullanicilar 1──* dersler (ogretmen_id)

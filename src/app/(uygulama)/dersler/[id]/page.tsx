@@ -135,7 +135,13 @@ export default async function DersSayfasi({ params }: PageProps<"/dersler/[id]">
                 <input type="hidden" name="id" value={ders.id} />
                 <label className="alan">
                   <span>Öğretmen</span>
-                  <select name="ogretmen_id" defaultValue={ders.ogretmen_id} className="girdi">
+                  {/* key: öğretmen değişince kutu yeniden kurulur; yoksa form sıfırlanınca eskisine döner. */}
+                  <select
+                    key={ders.ogretmen_id}
+                    name="ogretmen_id"
+                    defaultValue={ders.ogretmen_id}
+                    className="girdi"
+                  >
                     {ogretmenler?.map((o) => (
                       <option key={o.id} value={o.id}>
                         {adSoyad(o)}

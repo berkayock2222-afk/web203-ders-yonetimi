@@ -50,7 +50,8 @@ export default async function KullanicilarSayfasi() {
                 <td>
                   <AksiyonFormu aksiyon={rolDegistir} dugme="Kaydet" dugmeSinifi="dugme-ikincil" satirIci>
                     <input type="hidden" name="kullanici_id" value={k.id} />
-                    <select name="rol" defaultValue={k.rol} className="girdi !w-auto">
+                    {/* key: rol değişince kutu yeniden kurulur; yoksa form sıfırlanınca eski role döner. */}
+                    <select key={k.rol} name="rol" defaultValue={k.rol} className="girdi !w-auto">
                       {ROLLER.map((r) => (
                         <option key={r} value={r}>
                           {ROL_ADLARI[r]}
